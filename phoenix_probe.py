@@ -10,7 +10,7 @@ import sys
 import threading
 import time
 
-BASE = r"~/2026-11-13-20-20-56/goai/engines/phoenix/PhoenixGo-win-x64-gpu-with-cuda-v1"
+BASE = r"engines/phoenix/PhoenixGo-win-x64-gpu-with-cuda-v1"
 EXE = os.path.join(BASE, "bin", "mcts_main.exe")
 CFG = os.path.join(BASE, "etc", "mcts_1gpu_notensorrt.conf")
 LOG = r"D:/tmp/phoenix_probe.log"
